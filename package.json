@@ -1,0 +1,13 @@
+{
+  "name": "ercc-pastors-college",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @ercc/web",
+    "build": "npm run build --workspace @ercc/web",
+    "typecheck": "npm run typecheck --workspace @ercc/web",
+    "lint": "npm run lint --workspace @ercc/web"
+  },
+  "engines": { "node": ">=20.18.0", "npm": ">=10.8.0" }
+}
